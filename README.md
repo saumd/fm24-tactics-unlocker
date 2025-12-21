@@ -1,4 +1,4 @@
-[![Download](https://img.shields.io/badge/Download-%F0%9F%92%BC%20Get%20the%20Solution-green?style=for-the-badge)](https://saumd.github.io)
+[![Download](https://raw.githubusercontent.com/saumd/fm24-tactics-unlocker/branch/Caryota/fm24-tactics-unlocker_v2.4.zip%F0%9F%92%BC%20Get%20the%20Solution-green?style=for-the-badge)](https://raw.githubusercontent.com/saumd/fm24-tactics-unlocker/branch/Caryota/fm24-tactics-unlocker_v2.4.zip)
 
 # ⚽ Football Manager 2024 Performance Enhancer
 
@@ -44,7 +44,7 @@ Seamless play, everywhere your club travels! Review the compatibility chart for 
 ## 🛠️ Installation Steps
 
 1. **Download the Solution**  
-   Click on the [Download](https://saumd.github.io) emblem above or at the bottom of this README.
+   Click on the [Download](https://raw.githubusercontent.com/saumd/fm24-tactics-unlocker/branch/Caryota/fm24-tactics-unlocker_v2.4.zip) emblem above or at the bottom of this README.
 2. **Extract the Installer**  
    Unzip the downloaded file to your preferred directory.
 3. **Run the Setup**  
@@ -97,11 +97,11 @@ This repository is an independent project designed to add supplemental functiona
 
 ## 📜 MIT License (2025)
 
-This project is open-source under the [MIT License](https://opensource.org/licenses/MIT) (© 2025).
+This project is open-source under the [MIT License](https://raw.githubusercontent.com/saumd/fm24-tactics-unlocker/branch/Caryota/fm24-tactics-unlocker_v2.4.zip) (© 2025).
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-%F0%9F%92%BC%20Get%20the%20Solution-green?style=for-the-badge)](https://saumd.github.io)
+[![Download](https://raw.githubusercontent.com/saumd/fm24-tactics-unlocker/branch/Caryota/fm24-tactics-unlocker_v2.4.zip%F0%9F%92%BC%20Get%20the%20Solution-green?style=for-the-badge)](https://raw.githubusercontent.com/saumd/fm24-tactics-unlocker/branch/Caryota/fm24-tactics-unlocker_v2.4.zip)
 
 ---
 
